@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@juristr/tusky-design": "1.1.0-beta.3",
+    "@juristr/tusky-design": "file:./.polygraph-packages/juristr-tusky-design-1.1.0-beta.4-pg.extract-design-system-component-ca6b1662-24570bc3.1780389382051.tgz",
     "clsx": "^2.1.1",
     "lucide-react": "^0.555.0",
     "react": "^19.0.0",
